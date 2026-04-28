@@ -47,8 +47,11 @@ Desenvolvido para laboratórios de psicologia em instituições de ensino superi
 
 O OperantLab é um software comercial. O acesso é licenciado por instituição e por período.
 
-Para adquirir uma licença, entre em contato:  
-**operantlab2026@gmail.com**
+Para adquirir uma licença ou obter mais informações:
+
+- **Site:** [www.operantlab.com.br](https://www.operantlab.com.br)
+- **E-mail:** operantlab@operantlab.com.br
+- **CNPJ:** 66.432.976/0001-41
 
 ---
 
