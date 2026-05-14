@@ -1,6 +1,6 @@
 <div align="center">
 
-# OperantLab
+# OperantLab™
 
 **Software para experimentos de condicionamento operante**  
 Pesquisa e ensino em análise do comportamento humano
@@ -19,24 +19,25 @@ Acesse a [página de releases](https://github.com/operantlabsoftware/operantlab-
 
 | Sistema | Arquivo | Instruções |
 |---|---|---|
-| **Windows 10/11** | `Instalador_OperantLab_vX.X.X.exe` | Execute o instalador e siga os passos |
-| **Linux (AppImage)** | `OperantLab-vX.X.X-x86_64.AppImage` | `chmod +x *.AppImage && ./OperantLab-*.AppImage` |
-| **Linux (tar.gz)** | `OperantLab_linux_vX.X.X.tar.gz` | Extraia e execute `./OperantLab` |
+| **Windows 10/11** |  | Execute o instalador e siga os passos |
+| **Linux (AppImage)** |  |  |
+| **Linux (tar.gz)** |  | Extraia e execute  |
 
 ---
 
-## O que é o OperantLab?
+## O que é o OperantLab™?
 
-O OperantLab é um sistema desktop para criação e execução de experimentos de condicionamento operante com participantes humanos, inspirado na caixa de Skinner.
+O OperantLab™ é um sistema desktop para criação e execução de experimentos de condicionamento operante com participantes humanos, inspirado na caixa de Skinner.
 
 Desenvolvido para laboratórios de psicologia em instituições de ensino superior, o software permite que professores e pesquisadores configurem experimentos completos e os disponibilizem para alunos e participantes — tudo em uma interface intuitiva, sem necessidade de programação.
 
 ### Funcionalidades principais
 
-- **10 esquemas de reforço** — CRF, FR, VR, FI, VI, FT, VT, DRL, DRH e Extinção
+- **11 esquemas de reforço** — CRF, FR, VR, FI, VI, FT, VT, DRL, DRH, LAG e Extinção
 - **Dois ambientes independentes** — Aula (Professor/Aluno) e Pesquisa (Pesquisador/Participante)
 - **Sincronização entre máquinas** — experimentos publicados ficam disponíveis automaticamente em todo o laboratório
-- **Exportação CSV** — registro completo de cada sessão para análise
+- **Exportação CSV** — registro completo de cada sessão para análise estatística
+- **Analisador integrado** — visualização de frequência acumulada, taxa de respostas e índice U de imprevisibilidade
 - **Multilíngue** — interface em Português, Inglês e Espanhol
 - **Monitor de pré-teste** — visualização em tempo real do experimento antes de aplicar com participantes
 - **Criptografia AES-256-GCM** — arquivos de experimento protegidos no servidor
@@ -45,7 +46,7 @@ Desenvolvido para laboratórios de psicologia em instituições de ensino superi
 
 ## Licenciamento
 
-O OperantLab é um software comercial. O acesso é licenciado por instituição e por período.
+O OperantLab™ é um software comercial. O acesso é licenciado por instituição e por período.
 
 Para adquirir uma licença ou obter mais informações:
 
@@ -57,6 +58,7 @@ Para adquirir uma licença ou obter mais informações:
 
 <div align="center">
 
-Desenvolvido por **OperantLab Psicologia e Software Ltda**
+Desenvolvido por **OperantLab Psicologia e Software Ltda**  
+Marca Registrada INPI nº 943605261
 
 </div>
